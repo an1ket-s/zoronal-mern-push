@@ -1,0 +1,31 @@
+.stars {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.starWrap {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+  transition: transform 0.1s;
+}
+
+.starWrap:not([style*="default"]):hover {
+  transform: scale(1.15);
+}
+
+.starSvg {
+  display: block;
+}
+
+.label {
+  margin-left: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* Sizes */
+.sm .starSvg { width: 16px; height: 16px; }
+.md .starSvg { width: 22px; height: 22px; }
+.lg .starSvg { width: 28px; height: 28px; }

@@ -1,0 +1,87 @@
+.card {
+	background: var(--white);
+	border-radius: 8px;
+	padding: 20px 0;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+}
+
+.left {
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+}
+
+.avatar {
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	background: var(--purple);
+	color: var(--white);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 15px;
+	font-weight: 600;
+	flex-shrink: 0;
+}
+
+.name {
+	font-weight: 600;
+	font-size: 15px;
+	color: var(--text);
+}
+
+.date {
+	font-size: 12px;
+	color: var(--text-muted);
+	margin-top: 2px;
+}
+
+.subject {
+	font-weight: 600;
+	font-size: 14px;
+	color: var(--text);
+}
+
+.text {
+	font-size: 14px;
+	color: var(--text);
+	line-height: 1.6;
+}
+
+.footer {
+	display: flex;
+	gap: 12px;
+	margin-top: 8px;
+}
+
+.likeBtn,
+.dislikeBtn,
+.shareBtn {
+	background: none;
+	border: 1px solid var(--border);
+	padding: 5px 14px;
+	border-radius: 20px;
+	font-size: 13px;
+	color: var(--text-muted);
+	transition: all 0.2s;
+}
+
+.likeBtn:hover,
+.dislikeBtn:hover,
+.shareBtn:hover {
+	background: var(--gray-bg);
+	color: var(--text);
+}
+
+.nameDate {
+	margin-bottom: 13px;
+}

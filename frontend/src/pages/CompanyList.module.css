@@ -1,0 +1,123 @@
+.page {
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 0 20px 40px;
+}
+
+.filterBar {
+	display: flex;
+	align-items: flex-end;
+	gap: 48px;
+	padding: 20px 0;
+	flex-wrap: wrap;
+}
+
+.filterLeft {
+	display: flex;
+	align-items: flex-end;
+	gap: 12px;
+	flex: 1;
+	min-width: 0;
+}
+
+.cityField {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	flex: 1;
+}
+
+.cityLabel {
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--text-muted);
+}
+
+.cityInput {
+	position: relative;
+}
+
+.input {
+	width: 100%;
+	border: 1px solid var(--border);
+	border-radius: 6px;
+	padding: 10px 40px 10px 14px;
+	font-size: 14px;
+	background: var(--white);
+	color: var(--text);
+}
+
+.input:focus {
+	border-color: var(--purple);
+	outline: none;
+}
+
+.pinIcon {
+	position: absolute;
+	right: 12px;
+	top: 50%;
+	transform: translateY(-50%);
+	display: flex;
+	align-items: center;
+	pointer-events: none;
+}
+
+.findBtn {
+	background: var(--btn-gradient);
+	color: var(--white);
+	padding: 10px 20px;
+	border-radius: 6px;
+	font-size: 14px;
+	font-weight: 500;
+	white-space: nowrap;
+	transition: opacity 0.2s;
+}
+
+.findBtn:hover {
+	opacity: 0.9;
+}
+
+.addBtn {
+	background: var(--btn-gradient);
+	color: var(--white);
+	padding: 10px 20px;
+	border-radius: 6px;
+	font-size: 14px;
+	font-weight: 500;
+	white-space: nowrap;
+	transition: opacity 0.2s;
+}
+
+.addBtn:hover {
+	opacity: 0.9;
+}
+
+.divider {
+	border: none;
+	border-top: 1px solid var(--border);
+	margin: 0;
+}
+
+.content {
+	margin-top: 8px;
+}
+
+.resultCount {
+	font-size: 13px;
+	font-weight: 500;
+	color: var(--text-muted);
+	margin-bottom: 12px;
+}
+
+.list {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.msg {
+	text-align: center;
+	color: var(--text-muted);
+	padding: 40px 0;
+	font-size: 15px;
+}

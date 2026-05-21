@@ -1,0 +1,47 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --purple: #7B2FBE;
+  --purple-hover: #6a27a5;
+  --btn-gradient: linear-gradient(90deg, #a855f7, #4338ca);
+  --btn-gradient-hover: linear-gradient(90deg, #9333ea, #3730a3);
+  --dark: #1a1a2e;
+  --gray-bg: #f5f5f5;
+  --border: #e0e0e0;
+  --text: #333;
+  --text-muted: #777;
+  --star: #f5a623;
+  --white: #ffffff;
+}
+
+body {
+  font-family: 'Nunito', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--gray-bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+input, textarea, select {
+  font-family: inherit;
+  outline: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}

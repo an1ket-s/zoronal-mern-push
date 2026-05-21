@@ -1,0 +1,19 @@
+.img,
+.placeholder {
+  border-radius: 10px;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* sizes */
+.sm  { width: 56px;  height: 56px;  font-size: 24px; }
+.md  { width: 72px;  height: 72px;  font-size: 32px; }
+.lg  { width: 80px;  height: 80px;  font-size: 36px; }
