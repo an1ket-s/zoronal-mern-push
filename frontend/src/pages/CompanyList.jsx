@@ -5,6 +5,7 @@ import AddCompanyModal from "../components/AddCompanyModal";
 import LocationIcon from "../components/LocationIcon";
 import Button from "../components/Button";
 import SortDropdown from "../components/SortDropdown";
+import Loader from "../components/Loader";
 import styles from "./CompanyList.module.css";
 
 const SORT_OPTIONS = [
@@ -78,7 +79,7 @@ export default function CompanyList() {
 
 			<div className={styles.content}>
 				{loading ? (
-					<p className={styles.msg}>Loading...</p>
+					<Loader />
 				) : (
 					<>
 						<p className={styles.resultCount}>Result Found: {companies.length}</p>

@@ -13,6 +13,7 @@ import CompanyLogo from "../components/CompanyLogo";
 import LocationIcon from "../components/LocationIcon";
 import Button from "../components/Button";
 import SortDropdown from "../components/SortDropdown";
+import Loader from "../components/Loader";
 import styles from "./CompanyDetail.module.css";
 
 const SORT_OPTIONS = [
@@ -84,7 +85,7 @@ export default function CompanyDetail() {
 		} catch {}
 	};
 
-	if (loading) return <p className={styles.msg}>Loading...</p>;
+	if (loading) return <Loader />;
 	if (!company) return null;
 
 	const founded = company.foundedOn
